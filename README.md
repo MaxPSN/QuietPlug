@@ -6,11 +6,9 @@ I'm putting an end to this.
 
 Vibecoded this with Google's own AIstudio
 
-Despite what the readme says. You can toggle all options in the setting app.
+Despite what the readme says. You can toggle all options in the setting app. I ain't gonna troubleshoot this so keep that logging option off. Thank you
 
-The app in the release is target to Android 14 but it should work on 12-16
-
-
+The app in the release is targeted for Android 14 but it should work on 12-16
 
 Below is the untouched stock readme for Android 15
 
