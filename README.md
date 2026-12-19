@@ -2,13 +2,17 @@
 The Indian engineers in Google thought it's funny to add a cumming effect when you plug in a charger.
 I'm putting an end to this.
 
+<img width="480" alt="_20261219_170831" src="https://github.com/user-attachments/assets/2ba36125-9e6a-4f6e-9fb3-3efbb0c75e40" />
+
 Vibecoded this with Google's own AIstudio
-
-
 
 Despite what the readme says. You can toggle all options in the setting app.
 
-Below is the untouched stock readme
+The app in the release is target to Android 14 but it should work on 12-16
+
+
+
+Below is the untouched stock readme for Android 15
 
 --------------------------
 
