@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "dev.quietplug.xposed"
-    compileSdk = 35
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "dev.quietplug.xposed"
         minSdk = 30
-        targetSdk = 35
+        targetSdk = 34
         versionCode = 130
         versionName = "1.3.0"
     }

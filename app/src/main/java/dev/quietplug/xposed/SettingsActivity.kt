@@ -54,7 +54,7 @@ class SettingsActivity : Activity() {
         root.addView(title)
 
         val subtitle = TextView(this).apply {
-            text = "Android 15 · AOSP charging flash & ripple disabler"
+            text = "Android 14 · AOSP charging flash & ripple disabler"
             setTextColor(Color.parseColor("#94A3B8"))
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
             setPadding(0, dp(4), 0, dp(16))

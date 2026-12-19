@@ -1,6 +1,6 @@
 # QuietPlug (LSPosed Module)
 
-Generated for **Android 15 (Pure AOSP)**.
+Generated for **Android 14 (Pure AOSP)**.
 
 - **Screen wake on plug/unplug:** Disabled
 - **Wired charging ripple:** Disabled
@@ -16,7 +16,7 @@ Generated for **Android 15 (Pure AOSP)**.
 3. Download `quietplug_no_charge_anim-debug-apk` and extract `app-debug.apk`.
 
 ### Option B — Android Studio / Local Gradle
-1. Open this folder in **Android Studio** (JDK 17 + Android SDK 35).
+1. Open this folder in **Android Studio** (JDK 17 + Android SDK 34).
 2. Run **Build → Build APK(s)** (or `gradle assembleDebug` in terminal).
 3. Install `app/build/outputs/apk/debug/app-debug.apk`.
 
