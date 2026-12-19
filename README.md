@@ -1,3 +1,17 @@
+# Hello there
+The Indian engineers in Google thought it's funny to add a cumming effect when you plug in a charger.
+I'm putting an end to this.
+
+Vibecoded this with Google's own AIstudio
+
+
+
+Despite what the readme says. You can toggle all options in the setting app.
+
+Below is the untouched stock readme
+
+--------------------------
+
 # QuietPlug (LSPosed Module)
 
 Generated for **Android 15 (Pure AOSP)**.
