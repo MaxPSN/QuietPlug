@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "QuietPlug"
+rootProject.name = "QuietPlug Legacy"
 include(":app")

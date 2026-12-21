@@ -12,9 +12,10 @@
         <meta-data
             android:name="xposeddescription"
             android:value="@string/xposed_description" />
+        <!-- API 82 supports EdXposed (Pie/Q) as well as Riru/Zygisk LSPosed -->
         <meta-data
             android:name="xposedminversion"
-            android:value="93" />
+            android:value="82" />
         <meta-data
             android:name="xposedsharedprefs"
             android:value="true" />
@@ -26,7 +27,7 @@
             android:name=".SettingsActivity"
             android:exported="true"
             android:label="@string/app_name"
-            android:theme="@style/Theme.QuietPlug">
+            android:theme="@style/Theme.QuietPlugLegacy">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

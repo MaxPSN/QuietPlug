@@ -1,2 +1,2 @@
--keep class dev.quietplug.xposed.MainHook { *; }
--keep class dev.quietplug.xposed.SettingsActivity { public static boolean isModuleActive(); }
+-keep class dev.quietplug.legacy.MainHook { *; }
+-keep class dev.quietplug.legacy.SettingsActivity { public static boolean isModuleActive(); }
