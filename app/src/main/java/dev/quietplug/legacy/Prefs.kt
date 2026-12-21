@@ -6,6 +6,7 @@ package dev.quietplug.legacy
  * charging haptics kept on by default.
  */
 object Prefs {
+    const val PACKAGE_NAME = "dev.quietplug.legacy"
     const val NAME = "quietplug_legacy_prefs"
 
     const val KEY_WIRELESS_ANIM = "block_wireless_animation"

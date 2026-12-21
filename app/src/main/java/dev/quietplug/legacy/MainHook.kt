@@ -19,7 +19,7 @@ class MainHook : IXposedHookLoadPackage {
         when (lpparam.packageName) {
             "com.android.systemui" -> hookSystemUi(lpparam.classLoader)
             "android" -> hookAndroidFramework(lpparam.classLoader)
-            BuildConfig.APPLICATION_ID -> hookSelfStatus(lpparam.classLoader)
+            Prefs.PACKAGE_NAME -> hookSelfStatus(lpparam.classLoader)
         }
     }
 
@@ -236,7 +236,7 @@ class MainHook : IXposedHookLoadPackage {
     }
 
     private val prefs: XSharedPreferences by lazy {
-        XSharedPreferences(BuildConfig.APPLICATION_ID, Prefs.NAME)
+        XSharedPreferences(Prefs.PACKAGE_NAME, Prefs.NAME)
     }
 
     private fun pref(key: String, defaultValue: Boolean): Boolean {
